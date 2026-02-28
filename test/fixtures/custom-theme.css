@@ -1,0 +1,27 @@
+/* Custom test theme */
+h1 {
+  font-size: 36pt;
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 24pt;
+  color: #2ecc71;
+}
+
+p {
+  font-size: 12pt;
+  color: #2c3e50;
+  line-height: 1.8;
+}
+
+pre {
+  background-color: #282c34;
+  padding: 16pt;
+  font-size: 9pt;
+}
+
+a {
+  color: #3498db;
+}
